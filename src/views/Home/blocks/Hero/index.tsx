@@ -28,7 +28,8 @@ const Hero = (): JSX.Element => {
     }
   };
 
-  const handleSave = (): void => {
+  const handleSave = (link: string, password: string): void => {
+    setChooseLink((prev) => prev ? { ...prev, link, password } : prev);
     setStep(3);
   };
 
