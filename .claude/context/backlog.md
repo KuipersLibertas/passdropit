@@ -52,6 +52,10 @@
 - [ ] "Share a Procreate brush pack from Google Drive without it leaking" — Procreate niche (added 2026-11)
 - [ ] ⭐ **"How to password protect a Notion page link"**, to be published at slug **`how-to-share-a-notion-link`**. Keyword: `password protect notion page` / `protect notion link`. Five retired Notion URLs still rank around position 10 (about 83 impressions in 28 days) while serving empty pages, so re-using this slug, with 301s from the others, recovers that equity immediately. The SERP is vendor blogs (Papermark, Peony, bullet.so, Super), so lead with the free option. *(SEO W46)*
 - [ ] "How to share CapCut templates / VN presets with a password" — creator niche. The Alight Motion post reached position 17.7 within a week of publishing. *(SEO W46)*
+- [ ] "How to share a free drum kit without it getting leaked (and see who downloads it)" — beatmaker niche, Tier 1 (added 2026-12)
+- [ ] "How to run a time-limited 'subscriber milestone' free kit giveaway with an expiring link" — beatmaker niche (added 2026-12)
+- [ ] "Gate the free version of your sample pack: Dropbox link with password for Patreon supporters" — beatmaker niche (added 2026-12)
+- [ ] "How to share worksheets from Google Drive without them being resold" — teacher-creator niche, Tier 1 (added 2026-12)
 - [ ] Indonesian-language version of the core "password protect a Dropbox link" how-to. Keyword: `cara memberi password link dropbox`. Competitor lock.pub localises this topic, and Indonesia is the #1 country. *(SEO W45, re-added W46)*
 
 ### Published
