@@ -1,6 +1,6 @@
 # Passdropit — Audience Personas
 
-*Maintained by Marketing Agent. Last updated: 2026-11-01.*
+*Maintained by Marketing Agent. Last updated: 2026-12-01.*
 
 ---
 
@@ -16,8 +16,9 @@
 ---
 
 ## The Beatmaker / Sample Pack Producer — Music Production (Tier 1 target)
-**Status:** Hypothesis (2026-11) — not yet validated with real creators
-**Platform:** YouTube, Instagram, SoundCloud; sells via Gumroad/itch.io/Patreon
+**Status:** Partially validated (2026-12) — search snippets confirm free drum kits shared via Dropbox/Google Drive in YouTube descriptions with a paid tier alongside; no creator conversations yet
+**Platform:** YouTube, Instagram, SoundCloud, r/MusicSamplesPacks; sells via Gumroad/itch.io/Patreon
+**Sub-segment (Dec 2026 focus):** Beatmakers using a free kit as a lead magnet / subscriber-milestone gift ("25K special") and a paid full kit
 **File type shared:** Sample packs, drum kits, MIDI packs, synth presets (large .zip/.wav)
 **Current sharing method:** Dropbox / Google Drive / MEGA links in video descriptions
 **Pain point:** Packs re-uploaded to piracy "free VST" sites; no download visibility; links never expire; supporter-only drops can't be gated
@@ -36,6 +37,30 @@
 **Passdropit fit:** Password, download limit, tracking
 **Acquisition channel:** Blog SEO, Procreate community posts (with approval)
 **Estimated TAM:** Large but audience skews global/free-seeking; lower Tier 1 concentration
+
+---
+
+## The Video Editor — LUT / Overlay / Transition Pack Creator
+**Status:** Hypothesis (2026-12) — no creator-level Dropbox/Drive evidence found yet
+**Platform:** YouTube, TikTok, Instagram; CapCut/Premiere/After Effects/DaVinci
+**File type shared:** LUTs, overlays, transitions, project files, CapCut/VN templates
+**Current sharing method:** Likely Drive/Dropbox/MEGA in descriptions (unverified)
+**Pain point:** Free packs get re-hosted on forums; no download tracking
+**Passdropit fit:** Password, download limit, tracking
+**Acquisition channel:** Blog SEO (CapCut/VN/Alight Motion template posts already ranking)
+**Estimated TAM:** Large, but audience is more global than Tier 1
+
+---
+
+## The Teacher-Creator — Worksheets & Classroom Resources
+**Status:** Hypothesis (2026-12) — Tier 1 heavy but sells/shares mainly via TpT, Teach Starter and email funnels
+**Platform:** Instagram, TikTok, Facebook groups, blogs; some YouTube
+**File type shared:** Worksheets, lesson plans, printables (PDF/Docs)
+**Current sharing method:** TpT / email opt-in; Google Drive for free items
+**Pain point:** Paid materials redistributed via open Drive links
+**Passdropit fit:** Password, expiry, tracking
+**Acquisition channel:** Teacher Facebook groups / blog SEO (with approval)
+**Estimated TAM:** Large, high-value Tier 1; need for external gating unproven
 
 ---
 

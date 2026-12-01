@@ -54,10 +54,14 @@
 - [ ] "How to limit downloads on a Dropbox sample pack link" — music production niche (added 2026-11)
 - [ ] "Share a Procreate brush pack from Google Drive without it leaking" — Procreate niche (added 2026-11)
 - [ ] ⭐ **"How to password protect a Notion page link"**, to be published at slug **`how-to-share-a-notion-link`**. Keyword: `password protect notion page` / `protect notion link`. Five retired Notion URLs still rank around position 10 (about 83 impressions in 28 days) while serving empty pages, so re-using this slug, with 301s from the others, recovers that equity immediately. The SERP is vendor blogs (Papermark, Peony, bullet.so, Super), so lead with the free option. *(SEO W46)* — W47: still unwritten (2nd week). The legacy Notion URLs still get ~58 impressions at positions 9–10.5, but now 307 to `/`, so this equity will decay.
-- [ ] "How to share CapCut templates / VN presets with a password" — creator niche. The Alight Motion post reached position 17.7 within a week of publishing. *(SEO W46)* — W47: Alight Motion is now at **position 9.7** with the first blog click, so raise this one's priority.
+- [ ] "How to share a free drum kit without it getting leaked (and see who downloads it)" — beatmaker niche, Tier 1 (added 2026-12)
+- [ ] "How to run a time-limited 'subscriber milestone' free kit giveaway with an expiring link" — beatmaker niche (added 2026-12)
+- [ ] "Gate the free version of your sample pack: Dropbox link with password for Patreon supporters" — beatmaker niche (added 2026-12)
+- [ ] "How to share worksheets from Google Drive without them being resold" — teacher-creator niche, Tier 1 (added 2026-12)
 - [ ] Indonesian-language version of the core "password protect a Dropbox link" how-to. Keyword: `cara memberi password link dropbox`. Competitor lock.pub localises this topic, and Indonesia is the #1 country. *(SEO W45, re-added W46)*
 
 ### Published
+- how-to-share-capcut-templates-with-a-password (2026-12-01) — CapCut/VN creator niche; keyword: `share capcut template password`; feature image added (#9)
 - how-music-producers-can-protect-their-sample-packs (2026-11-15) — music producer niche; keyword: `protect sample pack`; feature image added — ⚠️ **SEO W47: NOT live (404).** It's uncommitted in the working copy with no PR. See the High Priority "Ship the sample-pack post" item.
 - how-to-track-who-downloads-your-lightroom-presets (2026-11-01) — keyword: `track dropbox downloads`; feature image added
 - how-to-set-an-expiry-date-on-a-dropbox-link (2026-10-18)
