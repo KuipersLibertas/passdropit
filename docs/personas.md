@@ -16,9 +16,8 @@
 ---
 
 ## The Beatmaker / Sample Pack Producer — Music Production (Tier 1 target)
-**Status:** Partially validated (2026-12) — search snippets confirm free drum kits shared via Dropbox/Google Drive in YouTube descriptions with a paid tier alongside; no creator conversations yet
-**Platform:** YouTube, Instagram, SoundCloud, r/MusicSamplesPacks; sells via Gumroad/itch.io/Patreon
-**Sub-segment (Dec 2026 focus):** Beatmakers using a free kit as a lead magnet / subscriber-milestone gift ("25K special") and a paid full kit
+**Status:** Hypothesis (2026-11) — not yet validated with real creators
+**Platform:** YouTube, Instagram, SoundCloud; sells via Gumroad/itch.io/Patreon
 **File type shared:** Sample packs, drum kits, MIDI packs, synth presets (large .zip/.wav)
 **Current sharing method:** Dropbox / Google Drive / MEGA links in video descriptions
 **Pain point:** Packs re-uploaded to piracy "free VST" sites; no download visibility; links never expire; supporter-only drops can't be gated
@@ -40,28 +39,45 @@
 
 ---
 
-## The Video Editor — LUT / Overlay / Transition Pack Creator
-**Status:** Hypothesis (2026-12) — no creator-level Dropbox/Drive evidence found yet
-**Platform:** YouTube, TikTok, Instagram; CapCut/Premiere/After Effects/DaVinci
-**File type shared:** LUTs, overlays, transitions, project files, CapCut/VN templates
-**Current sharing method:** Likely Drive/Dropbox/MEGA in descriptions (unverified)
-**Pain point:** Free packs get re-hosted on forums; no download tracking
-**Passdropit fit:** Password, download limit, tracking
-**Acquisition channel:** Blog SEO (CapCut/VN/Alight Motion template posts already ranking)
-**Estimated TAM:** Large, but audience is more global than Tier 1
+## The Editing-Pack Creator — Video Editing (Dec 2026 primary target)
+**Status:** Hypothesis (2026-12). Channels and behaviour verified on YouTube, but not yet validated by talking to creators.
+**Platform:** YouTube (long-form + Shorts), Instagram, Telegram; paid packs on Gumroad
+**File type shared:** "Free editing pack" zips: overlays, transitions, SFX, LUTs, After Effects / Premiere / CapCut project files (often 1–200 GB)
+**Current sharing method:** Google Drive folders in the video description. Bigger creators pair a free Drive pack with a paid Gumroad pack. Some use Telegram.
+**Pain point:** Packs reuploaded by re-sharer channels; no download count on Drive; "download quota exceeded" on popular folders; no gate between the free sampler and the paid pack
+**Passdropit fit:** "Subscriber special" password said in the video, download count + location stats, expiry for limited-time drops, logo branding (Pro)
+**Acquisition channel:** Blog SEO (editing-pack guides), `/for/video-editors` landing page, user-approved personal outreach
+**Example creators (2026-12-01):** Jack Cole (485K), Parthedits (259K), NDK Edit (118K), Noob editz (19.6K), danielダニ (10.6K)
+**Estimated TAM:** Dozens of channels with 10K–500K subs and a long tail of micro-channels; single videos reach 100K–375K views. Global (IN, SEA, US, BR).
 
 ---
 
-## The Teacher-Creator — Worksheets & Classroom Resources
-**Status:** Hypothesis (2026-12) — Tier 1 heavy but sells/shares mainly via TpT, Teach Starter and email funnels
-**Platform:** Instagram, TikTok, Facebook groups, blogs; some YouTube
-**File type shared:** Worksheets, lesson plans, printables (PDF/Docs)
-**Current sharing method:** TpT / email opt-in; Google Drive for free items
-**Pain point:** Paid materials redistributed via open Drive links
-**Passdropit fit:** Password, expiry, tracking
-**Acquisition channel:** Teacher Facebook groups / blog SEO (with approval)
-**Estimated TAM:** Large, high-value Tier 1; need for external gating unproven
+## The Mobile Preset Editor — Alight Motion / CapCut (defend)
+**Status:** Hypothesis (2026-12). Likely already a large part of current Organic Video traffic.
+**Platform:** YouTube Shorts, TikTok, Instagram Reels
+**File type shared:** Alight Motion XML / 5MB preset projects, CapCut templates
+**Current sharing method:** One Google Drive file link per preset; some Telegram
+**Pain point:** Presets reposted with credit removed; no download count
+**Passdropit fit:** Password in the video, download count (free tier is enough for most)
+**Acquisition channel:** SEO (Alight Motion + CapCut posts already published), Indonesian-language content
+**Example creators (2026-12-01):** rizfrankenstein (27.4K, videos at 107K–540K views), TECHNICAL P M M (12.3K, 989K-view video), Najwa Channel (49K)
+**Estimated TAM:** Very high views on small channels; ID/IN/PH-heavy, low eCPM, low Pro intent
 
 ---
+
+## The Notes Creator — Indian Education (watch-list)
+**Status:** Deprioritised (2026-12)
+**Platform:** YouTube, Telegram, own apps
+**File type shared:** Handwritten / short-note PDFs (CBSE, NEET, JEE)
+**Current sharing method:** Google Drive file per chapter (older videos); moving to Telegram channels
+**Pain point:** Notes leak into Telegram re-share groups
+**Passdropit fit:** Password + download limits; stronger if pay-per-download ships (small "pay for notes" fee)
+**Acquisition channel:** Not pursued now
+**Example creators (2026-12-01):** Gaurav Suthar (853K, Drive), Mahatmaji Educator (112K, Drive), Medico Om (189K, Telegram)
+**Estimated TAM:** Very large, but the Drive use is dated and moving to Telegram
+
+---
+
+**Cross-niche note (2026-12):** In ~40 new-niche video descriptions checked, every cloud link was Google Drive. None were Dropbox. Lead new-niche messaging with Google Drive.
 
 *(New personas added by Marketing Agent as new niches are identified)*
