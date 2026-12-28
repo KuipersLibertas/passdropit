@@ -2,7 +2,7 @@
 
 import React, { useState, useCallback, useContext } from 'react';
 import { useSession } from 'next-auth/react';
-import AdSlot from '@/components/AdSlot';
+import SideRailAds from '@/components/SideRailAds';
 import ValidationCheckForm from '@/views/Download/blocks/ValidationCheckForm';
 import DownloadGateway from '@/views/Download/blocks/DownloadGateway';
 import ApplicationContext from '@/contexts/ApplicationContext';
@@ -188,8 +188,7 @@ const Download = ({ linkInfo }: { linkInfo: IServerLinkDetail }): JSX.Element =>
       </Box>
 
       {/* Sticky side rail ad slots */}
-      <AdSlot tagId="4218" slotId="download-left" style={{ position: 'fixed', left: 0, top: 70 }} />
-      <AdSlot tagId="4219" slotId="download-right" style={{ position: 'fixed', right: 0, top: 70 }} />
+      <SideRailAds page="download" />
 
       {/* Footer */}
       <Box position="relative" zIndex={1}>

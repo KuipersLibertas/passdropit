@@ -3,7 +3,7 @@
 import React from 'react';
 import moment from 'moment';
 import CommonLayout from '@/views/shared/layouts/CommonLayout';
-import AdSlot from '@/components/AdSlot';
+import SideRailAds from '@/components/SideRailAds';
 import {
   Box,
   Grid,
@@ -21,12 +21,11 @@ const BlogOverview = ({ postList }: { postList: IPost[] }): JSX.Element => {
   const theme = useTheme();
 
   return (
-    <CommonLayout title="Blog Posts">
-      <AdSlot tagId="4218" slotId="blog-index-left" style={{ position: 'fixed', left: 0, top: 70 }} />
-      <AdSlot tagId="4219" slotId="blog-index-right" style={{ position: 'fixed', right: 0, top: 70 }} />
+    <CommonLayout title="Blog Posts" sideRails>
+      <SideRailAds page="blog-index" />
       <Grid container spacing={4} sx={{ pb: '3rem' }}>
         {postList.map((item, i) => (
-          <Grid item xs={12} sm={6} md={4} lg={3} key={i} >
+          <Grid item xs={12} sm={6} md={4} lg={6} xl={4} key={i} >
             <Box
               component="a"
               href={`/blog/${item.slug}`}

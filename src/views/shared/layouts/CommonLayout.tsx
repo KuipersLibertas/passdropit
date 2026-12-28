@@ -1,5 +1,6 @@
 import React from 'react';
 import Container from '@/components/Container';
+import { besideRailsSx } from '@/components/SideRailAds';
 
 import {
   Box,
@@ -12,8 +13,10 @@ type CommonLayoutProps = {
   title: string,
   description?: string,
   children: React.ReactNode,
+  // Keep content clear of the side rail ads
+  sideRails?: boolean,
 }
-const CommonLayout = ({ title, description, children }: CommonLayoutProps): JSX.Element => {
+const CommonLayout = ({ title, description, children, sideRails }: CommonLayoutProps): JSX.Element => {
   const theme = useTheme();
 
   return (
@@ -24,7 +27,7 @@ const CommonLayout = ({ title, description, children }: CommonLayoutProps): JSX.
           backgroundColor: 'alternate.main',
         }}        
       >
-        <Container sx={{ pb: { xs: '2.5rem', md: '5rem' } }}>
+        <Container sx={{ pb: { xs: '2.5rem', md: '5rem' }, ...(sideRails && besideRailsSx) }}>
           <Typography
             fontWeight={700}
             variant="h4"
@@ -72,7 +75,7 @@ const CommonLayout = ({ title, description, children }: CommonLayoutProps): JSX.
       <Box position="relative">
         <Container
           pt={{ xs: '1rem', sm: '1rem', md: '1rem' }}
-          
+          sx={sideRails ? besideRailsSx : undefined}
         >
           {children}
         </Container>

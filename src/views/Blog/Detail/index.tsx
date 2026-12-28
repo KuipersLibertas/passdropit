@@ -3,7 +3,8 @@
 import React from 'react';
 import moment from 'moment';
 import CommonLayout from '@/views/shared/layouts/CommonLayout';
-import AdSlot from '@/components/AdSlot';
+import SideRailAds, { NO_IN_ARTICLE_QUERY } from '@/components/SideRailAds';
+import useMediaQuery from '@mui/material/useMediaQuery';
 import InArticleAdSlot from '@/components/InArticleAdSlot';
 
 import {
@@ -21,12 +22,12 @@ import { IPost } from '@/types';
 
 
 const BlogDetail = ({ post }: { post: IPost }): JSX.Element => {
+  const hideInArticleAds = useMediaQuery(NO_IN_ARTICLE_QUERY);
 
   return (
-    <CommonLayout title={post?.title}>
+    <CommonLayout title={post?.title} sideRails>
       {/* Side rail ads */}
-      <AdSlot tagId="4218" slotId="blog-detail-left" style={{ position: 'fixed', left: 0, top: 70 }} />
-      <AdSlot tagId="4219" slotId="blog-detail-right" style={{ position: 'fixed', right: 0, top: 70 }} />
+      <SideRailAds page="blog-detail" />
       <Box
         display="flex"
         alignItems="center"
@@ -65,9 +66,11 @@ const BlogDetail = ({ post }: { post: IPost }): JSX.Element => {
       </Box>
 
       {/* In-article ad above post body — variant 1 (immediate, pre-defined by Setupad wrapper) */}
-      <Box sx={{ my: 2 }}>
-        <InArticleAdSlot variant={1} />
-      </Box>
+      {!hideInArticleAds && (
+        <Box sx={{ my: 2 }}>
+          <InArticleAdSlot variant={1} />
+        </Box>
+      )}
 
       <Box
         sx={{
@@ -103,9 +106,11 @@ const BlogDetail = ({ post }: { post: IPost }): JSX.Element => {
       />
 
       {/* In-article ad below post body — variant 2 (lazy, defined inline on viewport entry) */}
-      <Box sx={{ mt: 4 }}>
-        <InArticleAdSlot variant={2} />
-      </Box>
+      {!hideInArticleAds && (
+        <Box sx={{ mt: 4 }}>
+          <InArticleAdSlot variant={2} />
+        </Box>
+      )}
     </CommonLayout>
   );
 };

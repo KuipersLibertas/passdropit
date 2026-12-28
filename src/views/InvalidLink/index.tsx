@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import AdSlot from '@/components/AdSlot';
+import SideRailAds, { besideRailsSx } from '@/components/SideRailAds';
 import Container from '@/components/Container';
 
 import useMediaQuery from '@mui/material/useMediaQuery';
@@ -34,7 +34,7 @@ const InvalidLink = (): JSX.Element => {
       marginTop={-12}
       paddingTop={12}
     >
-      <Container>
+      <Container sx={besideRailsSx}>
         <Grid container>
           <Grid
             item
@@ -81,8 +81,7 @@ const InvalidLink = (): JSX.Element => {
           </Grid>
         </Grid>
       </Container>
-      <AdSlot tagId="4218" slotId="invalidlink-left" style={{ position: 'fixed', left: 0, top: 70 }} />
-      <AdSlot tagId="4219" slotId="invalidlink-right" style={{ position: 'fixed', right: 0, top: 70 }} />
+      <SideRailAds page="invalidlink" />
     </Box>
   );
 };
