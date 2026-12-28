@@ -20,14 +20,21 @@ import { useSession } from 'next-auth/react';
 import { UserLevel } from '@/utils/constants';
 
 declare global {
+  interface GptSlot {
+    addService: (s: object) => object;
+  }
   interface Window {
     googletag: {
       cmd: Array<() => void>;
       pubads: () => object;
-      defineSlot: (path: string, sizes: number[][], id: string) => { addService: (s: object) => object };
+      defineSlot: (path: string, sizes: number[][], id: string) => GptSlot | null;
+      destroySlots: (slots: GptSlot[]) => boolean;
       display: (id: string) => void;
     };
-    stpd: { initializeAdUnit: (id: string) => void };
+    stpd?: {
+      initializeAdUnit?: (id: string) => void;
+      terminateAdunit?: (id: string) => void;
+    };
   }
 }
 
@@ -103,9 +110,9 @@ export default function InArticleAdSlot({ variant }: Props) {
 
         gt.cmd.push(() => {
           gt.defineSlot(adPath, isDesktop ? DESKTOP_SIZES : MOBILE_SIZES, slotId)
-            .addService(gt.pubads());
+            ?.addService(gt.pubads());
           gt.display(slotId);
-          window.stpd?.initializeAdUnit(slotId);
+          window.stpd?.initializeAdUnit?.(slotId);
         });
       },
       { threshold: 0.1 },
