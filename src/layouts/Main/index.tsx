@@ -157,7 +157,10 @@ const MainLayout = ({
                 {showForgotPassword&& <ForgotPassword opened={showForgotPassword} />} 
                 {showUpgradePlan&& <UpgradePlan opened={showUpgradePlan} />}         
               </Box>
-              <Footer />
+              {/* Sits above the fixed side rail ads so they slide behind it at the page end */}
+              <Box position="relative" zIndex={1}>
+                <Footer />
+              </Box>
             </>
           }
           {mode === 2&&
