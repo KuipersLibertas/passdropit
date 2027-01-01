@@ -51,6 +51,9 @@
 - [ ] "Does Google Drive have password protection? (No — here's the workaround)" — keyword: `google drive password protection`; short definitional answer up top for featured snippet (added W44)
 
 - [ ] "How to stop your sample pack from being leaked on free-VST sites" — music production niche (added 2026-11)
+- [ ] "How to share a free drum kit on Google Drive without it being leaked (expiry + download limit)" — beatmaker niche, Drive-first; UTM `utm_source=beatmakers` (added 2027-01)
+- [ ] "How to run a time-limited subscriber-milestone giveaway (1K/10K special) with an expiring link" — beatmakers/YouTubers (added 2027-01)
+- [ ] "Why a public Google Drive folder is risky for your paid sample pack" — keyword idea: `google drive folder public link risks` (added 2027-01)
 - [ ] "How to limit downloads on a Dropbox sample pack link" — music production niche (added 2026-11)
 - [ ] "Share a Procreate brush pack from Google Drive without it leaking" — Procreate niche (added 2026-11)
 - [ ] ⭐ **"How to password protect a Notion page link"**, to be published at slug **`how-to-share-a-notion-link`**. Keyword: `password protect notion page` / `protect notion link`. Five retired Notion URLs still rank around position 10 (about 83 impressions in 28 days) while serving empty pages, so re-using this slug, with 301s from the others, recovers that equity immediately. The SERP is vendor blogs (Papermark, Peony, bullet.so, Super), so lead with the free option. *(SEO W46)* — W47: still unwritten (2nd week). The legacy Notion URLs still get ~58 impressions at positions 9–10.5, but now 307 to `/`, so this equity will decay.

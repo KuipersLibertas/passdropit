@@ -1,6 +1,6 @@
 # Passdropit — Audience Personas
 
-*Maintained by Marketing Agent. Last updated: 2026-12-01.*
+*Maintained by Marketing Agent. Last updated: 2027-01-01.*
 
 ---
 
@@ -16,7 +16,7 @@
 ---
 
 ## The Beatmaker / Sample Pack Producer — Music Production (Tier 1 target)
-**Status:** Partially validated (2026-12) — search snippets confirm free drum kits shared via Dropbox/Google Drive in YouTube descriptions with a paid tier alongside; no creator conversations yet
+**Status:** Partially validated (2027-01) — search snippets confirm free drum kits shared via Dropbox and (most often) public Google Drive files/folders in YouTube descriptions, incl. milestone giveaways ("1K Special", "25K Special") and paid tiers; no creator conversations yet
 **Platform:** YouTube, Instagram, SoundCloud, r/MusicSamplesPacks; sells via Gumroad/itch.io/Patreon
 **Sub-segment (Dec 2026 focus):** Beatmakers using a free kit as a lead magnet / subscriber-milestone gift ("25K special") and a paid full kit
 **File type shared:** Sample packs, drum kits, MIDI packs, synth presets (large .zip/.wav)
@@ -61,6 +61,18 @@
 **Passdropit fit:** Password, expiry, tracking
 **Acquisition channel:** Teacher Facebook groups / blog SEO (with approval)
 **Estimated TAM:** Large, high-value Tier 1; need for external gating unproven
+
+---
+
+## The Notion Template Creator — Productivity Templates
+**Status:** Low-fit hypothesis (2027-01) — Tier 1 heavy, but search shows Notion duplicate links and Gumroad, not Drive/Dropbox
+**Platform:** YouTube, X, Gumroad, Notion marketplace
+**File type shared:** Notion templates, PDFs/planners, bonus files
+**Current sharing method:** Notion duplicate links, Gumroad; Drive for bonus files
+**Pain point:** Free duplicate links shareable without control
+**Passdropit fit:** Password, expiry (for bonus/PDF downloads only)
+**Acquisition channel:** Blog SEO (low priority)
+**Estimated TAM:** Large; need for external gating unproven
 
 ---
 
